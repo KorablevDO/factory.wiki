@@ -32,3 +32,7 @@ Welcome to the factory wiki!
 https://github.com/qaload/qaload.github.io/wiki
 Методика APDEX – стандарт оценки производительности корпоративных приложений
 Формула Литтла - Среднее число заявок в системе равно произведению интенсивности входного потока на среднее время пребывания заявки в системе.
+Эквивалентное разбиение и pairwise 
+mind map
+QA QC
+https://admhelp.microfocus.com/vugen/en/2020.2.0/help/WebHelp/Content/VuGen/Vuser_script_Intellij.htm
