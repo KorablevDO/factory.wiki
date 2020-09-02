@@ -36,3 +36,4 @@ https://github.com/qaload/qaload.github.io/wiki
 mind map
 QA QC
 https://admhelp.microfocus.com/vugen/en/2020.2.0/help/WebHelp/Content/VuGen/Vuser_script_Intellij.htm
+https://admhelp.microfocus.com/vugen/en/2020.2.0/help/WebHelp/Content/VuGen/t_web_convert_web_to_java.htm
