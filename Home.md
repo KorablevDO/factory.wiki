@@ -41,3 +41,4 @@ https://marketplace.microfocus.com/appdelivery/content/LoadRunner-Developer
 https://marketplace.microfocus.com/appdelivery/content/ide-integration-content-ali-0
 https://habr.com/ru/post/479954/
 https://habr.com/ru/company/otus/blog/452624/
+Преимущества пула подключений?
