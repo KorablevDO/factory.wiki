@@ -42,3 +42,5 @@ https://marketplace.microfocus.com/appdelivery/content/ide-integration-content-a
 https://habr.com/ru/post/479954/
 https://habr.com/ru/company/otus/blog/452624/
 Преимущества пула подключений?
+jsoup - библиотека для парсинга html.
+перечислить библиотеки с которыми работал.
