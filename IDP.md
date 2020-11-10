@@ -12,6 +12,7 @@
 Учебный проект, на базе контейнеров, с ипользованием разных инструментов используемых в НТ.
 Data Science в области НТ.
 Мониторинг и логирование: Zabbix, Prometheus, ELK
+chronograf
 
 https://youtu.be/bWJhh4gQppA
 
