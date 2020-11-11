@@ -16,6 +16,7 @@ chronograf
 
 https://youtu.be/bWJhh4gQppA
 https://youtu.be/UZAslKLRCQM
+https://youtu.be/hyVLp2glgks
 
 
 | Навык         | Компетенция   | Ресурсы | Сроки |
