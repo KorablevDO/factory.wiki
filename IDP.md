@@ -15,6 +15,7 @@ Data Science в области НТ.
 chronograf
 
 https://youtu.be/bWJhh4gQppA
+https://youtu.be/UZAslKLRCQM
 
 
 | Навык         | Компетенция   | Ресурсы | Сроки |
