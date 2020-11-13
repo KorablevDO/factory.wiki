@@ -13,6 +13,7 @@
 Data Science в области НТ.
 Мониторинг и логирование: Zabbix, Prometheus, ELK
 chronograf
+kibana
 
 https://youtu.be/bWJhh4gQppA
 https://youtu.be/UZAslKLRCQM
