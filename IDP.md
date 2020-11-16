@@ -14,6 +14,15 @@ Data Science в области НТ.
 Мониторинг и логирование: Zabbix, Prometheus, ELK
 chronograf
 kibana
+Умение ясно излагать свои мысли.
+Понимание методологии и подходов к проведению нагрузочного тестирования
+Опыт работы с БД Oracle (SQL запросы, анализ производительности)
+Понимание метрик производительности.
+Знание различных методов тестирования ПО;
+Представление о работе web-проектов (клиент-серверная архитектура, REST API, GET и POST запросы, JSON, XML)
+Знание Apache JMeter, Gatling
+владение терминологией.
+Знание основ работы реляционных СУБД, SQL
 
 https://youtu.be/bWJhh4gQppA
 https://youtu.be/UZAslKLRCQM
@@ -24,3 +33,5 @@ https://youtu.be/hyVLp2glgks
 | ---           | ---           | ---     | ---   |
 | Content Cell  | Content Cell  |         |       |
 | Content Cell  | Content Cell  |         |       |
+
+Учебный проект:
