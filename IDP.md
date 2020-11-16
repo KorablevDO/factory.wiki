@@ -23,6 +23,7 @@ kibana
 Знание Apache JMeter, Gatling
 владение терминологией.
 Знание основ работы реляционных СУБД, SQL
+java flight recorder
 
 https://youtu.be/bWJhh4gQppA
 https://youtu.be/UZAslKLRCQM
