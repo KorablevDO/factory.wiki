@@ -29,6 +29,14 @@ https://youtu.be/bWJhh4gQppA
 https://youtu.be/UZAslKLRCQM
 https://youtu.be/hyVLp2glgks
 
+инфраструктурные метрики
+сервисные метрики
+бизнес метрики
+
+use method для инфраструктурных метрик
+red method для сервисных метрик
+the four golden signals
+квантиль - не персенталь случайно? - да
 
 | Навык         | Компетенция   | Ресурсы | Сроки |
 | ---           | ---           | ---     | ---   |
